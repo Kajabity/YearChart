@@ -96,13 +96,6 @@ namespace YearChart
             return ChartPanel.Draw(graphics, bounds);
         }
 
-        public void ZoomPageLayoutToFit()
-        {
-            pageLayoutZoomExplicit = false;
-            ApplyPageLayoutSize();
-            Invalidate();
-        }
-
         public void InvalidateChart()
         {
             ChartPanel.Invalidate();

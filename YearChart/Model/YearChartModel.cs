@@ -107,8 +107,8 @@ namespace YearChart.Model
 		{
 			get
 			{
-				if( startDate.Year == endDate.Year && startDate.Month == 1 && startDate.Day == 1 &&
-				   endDate.Month == 12 && endDate.Day == 31 )
+				if( startDate.Year == endDate.Year && startDate is { Month: 1, Day: 1 } &&
+                    endDate is { Month: 12, Day: 31 } )
 				{
 					return true;
 				}

@@ -34,7 +34,7 @@ namespace YearChart
 
         public FormWindowState WindowState { get; set; }
 
-        public bool HasBounds => Bounds.Width > 0 && Bounds.Height > 0;
+        public bool HasBounds => Bounds is { Width: > 0, Height: > 0 };
 
         public static MainWindowSettings Load()
         {
