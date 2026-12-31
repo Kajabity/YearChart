@@ -28,7 +28,7 @@
 ### Year Chart Panel
 
 - This component draws the chart in the place provided by the host.
-- Has a push pull relationship with the model.  
+- Has a push pull relationship with the model.
 - Closely tied to the Year Chart Layout.
 
 ### Year Chart Layout
